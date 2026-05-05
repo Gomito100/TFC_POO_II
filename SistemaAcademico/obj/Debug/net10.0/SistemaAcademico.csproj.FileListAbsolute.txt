@@ -1,0 +1,28 @@
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.exe
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.deps.json
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.runtimeconfig.json
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.dll
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.pdb
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.AssemblyInfoInputs.cache
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.AssemblyInfo.cs
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.csproj.CoreCompileInputs.cache
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.dll
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\refint\SistemaAcademico.dll
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.pdb
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.genruntimeconfig.cache
+C:\Users\Mendes\Desktop\Tarefas\SistemaAcademico\obj\Debug\net10.0\ref\SistemaAcademico.dll
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.GeneratedMSBuildEditorConfig.editorconfig
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.AssemblyInfoInputs.cache
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.AssemblyInfo.cs
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.csproj.CoreCompileInputs.cache
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.dll
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\refint\SistemaAcademico.dll
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.pdb
+D:\3º Ano II\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.exe
+D:\3º Ano II\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.deps.json
+D:\3º Ano II\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.runtimeconfig.json
+D:\3º Ano II\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.dll
+D:\3º Ano II\SistemaAcademico\bin\Debug\net10.0\SistemaAcademico.pdb
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\SistemaAcademico.genruntimeconfig.cache
+D:\3º Ano II\SistemaAcademico\obj\Debug\net10.0\ref\SistemaAcademico.dll
